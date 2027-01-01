@@ -49,6 +49,7 @@ Mostly **throwaway infrastructure**, things that delete themselves so nothing ro
 
 | repo | about | written in |
 |---|---|---|
+| [FenoX](https://github.com/realcgcristi/FenoX) | i wanted to edit one config file on android. now you can browse downloads with an ipod click wheel. [try the skyline and compare 33 themes](https://cgcristi.dev/fenox) | kotlin |
 | [pigeonsms](https://github.com/realcgcristi/pigeonsms) | chat app, android client, cloudflare workers backend. dms, spaces, calls, the works. | kotlin |
 | [nextfin](https://github.com/realcgcristi/nextfin) | a jellyfin client for android | dart |
 | [rpvlc](https://github.com/realcgcristi/rpvlc) | a simple TUI-based vlc rich presence discord with last.fm | javascript |
